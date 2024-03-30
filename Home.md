@@ -3,5 +3,5 @@
 Hola mundo
 
 ### Para mayor información 
-Escriba aquí
+[Escriba aquí](Contact)
 
